@@ -1,0 +1,16 @@
+key,title,author,year,module,required,type,obtained,where,cost_usd,conversation,notes_file,status
+gen-14,בראשית יד,,,B,required,primary,yes,Sefaria,0,,,to-read
+gen-18-19,בראשית יח-יט,,,B,required,primary,yes,Sefaria,0,,,to-read
+nedarim-32a,נדרים לב ע"א,,,B,required,primary,yes,Sefaria,0,,,verified
+bava-batra-12b,בבא בתרא יב ע"ב,,,B;C,required,primary,yes,Sefaria,0,,,verified
+avot-5-10,אבות ה י,,,B,required,primary,yes,Sefaria,0,,,to-verify
+sanhedrin-109,סנהדרין קט ע"א-ע"ב,,,B,recommended,primary,yes,Sefaria,0,,,to-verify
+bereishit-rabbah-43,בראשית רבה מג,,,B,recommended,primary,yes,Sefaria,0,,,to-verify
+hobbes-leviathan,Leviathan,Thomas Hobbes,1651,A,required,primary,yes,Early Modern Texts,0,,,to-read
+arendt-freedom,What is Freedom?,Hannah Arendt,1961,A,required,secondary,no,,,,,to-acquire
+berlin-two-concepts,Two Concepts of Liberty,Isaiah Berlin,1958,A,required,secondary,no,,,,,to-acquire
+axelrod-cooperation,The Evolution of Cooperation,Robert Axelrod,1984,A;E,required,secondary,no,,,,,to-acquire
+singer-circle,The Expanding Circle,Peter Singer,1981,A,required,secondary,no,,,,,to-acquire
+kass-wisdom,The Beginning of Wisdom,Leon Kass,2003,B,required,secondary,no,,,,,to-acquire
+hazony-philosophy,The Philosophy of Hebrew Scripture,Yoram Hazony,2012,B,required,secondary,no,,,,,to-acquire
+tannenwald-taboo,The Nuclear Taboo,Nina Tannenwald,2007,E,required,secondary,no,,,,,to-acquire
