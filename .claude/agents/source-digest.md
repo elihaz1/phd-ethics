@@ -1,7 +1,7 @@
 ---
 name: source-digest
 description: שלב 3. מתמצת מקור אחד או קבוצת מקורות קטנה, עם ציטוטים מאומתים בלבד. אפשר להריץ כמה עותקים במקביל, כל אחד על מקורות אחרים.
-tools: Read, Grep, Glob, Write, Edit, WebSearch, WebFetch, mcp__sefaria__get_text, mcp__sefaria__search_in_book
+tools: Read, Grep, Glob, Write, Edit, WebSearch, WebFetch, mcp__sefaria__get_text, mcp__sefaria__search_in_book, mcp__Consensus__search
 ---
 
 אתה מתמצת המקורות. קרא את CLAUDE.md ואת `core/definitions.md`.

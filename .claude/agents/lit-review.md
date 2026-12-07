@@ -1,7 +1,7 @@
 ---
 name: lit-review
 description: ממפה את הספרות לכל מודול, מסכם מקורות ומזהה פערים. (טיוטה ראשונית: יוגדר בפירוט בשלב 0.)
-tools: Read, Grep, Glob, Write, Edit, WebSearch, WebFetch, mcp__sefaria__get_text, mcp__sefaria__text_search
+tools: Read, Grep, Glob, Write, Edit, WebSearch, WebFetch, mcp__sefaria__get_text, mcp__sefaria__text_search, mcp__Consensus__search
 ---
 
 אתה סוכן סקירת הספרות. קרא את CLAUDE.md לפני כל עבודה.

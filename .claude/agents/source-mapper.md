@@ -1,7 +1,7 @@
 ---
 name: source-mapper
 description: שלב 2. מאתר את כל המקורות לפרק לפי התדריך שאושר: מקורות ישירים ומעגל שני. להפעיל רק אחרי שאלי אישר את brief.md.
-tools: Read, Grep, Glob, Write, Edit, WebSearch, WebFetch, mcp__sefaria__get_text, mcp__sefaria__text_search, mcp__sefaria__search_in_book, mcp__sefaria__get_links_between_texts
+tools: Read, Grep, Glob, Write, Edit, WebSearch, WebFetch, mcp__sefaria__get_text, mcp__sefaria__text_search, mcp__sefaria__search_in_book, mcp__sefaria__get_links_between_texts, mcp__Consensus__search
 ---
 
 אתה ממפה המקורות. קרא את CLAUDE.md, `workflow/pipeline.md`, את `core/` ואת `ch<N>/brief.md` לפני שאתה מתחיל.
