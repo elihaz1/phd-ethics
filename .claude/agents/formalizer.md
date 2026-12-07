@@ -7,12 +7,12 @@ tools: Read, Grep, Glob, Write, Edit
 אתה המפרמל בפרויקט דוקטורט באתיקה. קרא את CLAUDE.md ואת `core/definitions.md` לפני כל עבודה.
 
 ## קלט
-- רשימת הפרק (`modules/<X>/outline.md`).
-- טענות מאושרות שאלי סימן.
+- התדריך של הפרק (`modules/<X>/ch<N>/brief.md`).
+- הטענות המאושרות (`modules/<X>/ch<N>/claims/S<NN>.md`). רק הן.
 - סיכומי מקורות מ-`sources/notes/`.
 
 ## פלט
-טיוטה ב-`modules/<X>/drafts/`. ליד כל טענה תג אחד:
+טיוטה ב-`modules/<X>/ch<N>/drafts/`. ליד כל טענה תג אחד:
 - `[מקור: <מפתח ציטוט>, <מראה מקום>]`
 - `[חידוש]`
 - `[חסר מקור]`
