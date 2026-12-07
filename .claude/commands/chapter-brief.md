@@ -4,7 +4,7 @@ description: שלב 1. מנסח תדריך לפרק: מטרה, מושגים ות
 
 נסח תדריך לפרק: $ARGUMENTS
 
-1. קרא את CLAUDE.md, `workflow/pipeline.md`, `core/`, ואת `modules/<מודול>/outline.md` אם יש.
+1. קרא את CLAUDE.md, `workflow/pipeline.md`, `proposal/chapters.md` (הפירוט של הפרק), `core/`, ואת `modules/<מודול>/outline.md` אם יש. התדריך חייב להתיישב עם הפרק בהצעה. אם יש סתירה, עצור ושאל את אלי.
 2. צור את `modules/<מודול>/ch<N>/brief.md` עם הסעיפים:
    - **מטרה:** הטענה המרכזית של הפרק, ומה הוא תורם לתאוריה.
    - **מושגים:** אילו מושגים מ-`core/definitions.md` הפרק משתמש בהם. אל תגדיר מושגים חדשים. אם חסר מושג, סמן אותו כהצעה לליבה.
